@@ -1,4 +1,3 @@
-# samuel es mierda
 
 # Bienvenido a mi trabajo final
 
