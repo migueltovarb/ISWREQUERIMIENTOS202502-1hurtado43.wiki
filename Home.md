@@ -64,7 +64,11 @@ Este documento incluye toda la información necesaria para comprender el anális
 - IEEE. (1998). IEEE Recommended Practice for Software Requirements Specifications (IEEE Std 830-1998).  
   Template SRS (Software Requirements Specification). IEEE Computer Society.
 
-# 7. Autor del proyecto
+# pagina funcional
+
+# https://jobmatch-space.lovable.app/
+
+# 8. Autor del proyecto
 
 Este proyecto fue desarrollado por Samuel Santiago Hurtado Argoti, estudiante de Ingeniería de Software, como parte del trabajo académico de la asignatura Ingeniería de Requisitos. El documento se elaboró siguiendo lineamientos metodológicos y estándares orientados a garantizar la comprensión, trazabilidad y calidad de los requisitos del sistema.
 
